@@ -1,0 +1,3 @@
+panel,rows_plotted,table_s2_rows,dots_within_tol,ci_lower_within_tol,ci_upper_within_tol,tolerance,max_abs_diff,red_line_value
+4a,10,10,10,10,10,0.03,0.018,91.468
+4b,13,13,13,13,13,0.03,0.029,88.983

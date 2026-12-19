@@ -1,0 +1,5 @@
+numpy
+# make_overlays.py only
+pymupdf
+matplotlib
+pillow

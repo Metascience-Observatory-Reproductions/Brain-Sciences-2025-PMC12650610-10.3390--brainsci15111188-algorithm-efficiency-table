@@ -1,0 +1,206 @@
+{
+ "method": "rngdetect.report.extend",
+ "accept_bits": 20.0,
+ "decoy_gap_bits": 10.0,
+ "stream_length": 16000,
+ "streams": [
+  {
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "continues": [
+    45
+   ]
+  }
+ ],
+ "results": [
+  {
+   "column": "Mean Efficiency (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 23,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "kind": "affine",
+   "position": 0,
+   "evidence_bits": 250.05,
+   "position_cost_bits": 13.96,
+   "continues": false,
+   "positions_matching": 1,
+   "a": 86.99999999871484,
+   "b": 7.00000000063752,
+   "max_abs_resid": 6.070735025787144e-09,
+   "tolerance": 0.000664527751,
+   "menu_cost_bits": 1.58,
+   "net_bits": 234.51,
+   "tried": {
+    "positions": 15978,
+    "kinds": 3
+   },
+   "status": "accepted",
+   "accepted": true
+  },
+  {
+   "column": "Standard Deviation rows 3-14",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 12,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "kind": "affine",
+   "position": 25,
+   "evidence_bits": 121.02,
+   "position_cost_bits": 13.96,
+   "continues": false,
+   "positions_matching": 1,
+   "a": 1.500000000275775,
+   "b": 1.2999999996721885,
+   "max_abs_resid": 5.484848131231956e-10,
+   "tolerance": 0.0001194936106,
+   "menu_cost_bits": 1.58,
+   "net_bits": 105.48,
+   "tried": {
+    "positions": 15989,
+    "kinds": 3
+   },
+   "status": "accepted",
+   "accepted": true
+  },
+  {
+   "column": "Standard Deviation rows 1-23 except 2",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 22,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "Sample Size",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 23,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "95% CI Lower (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 23,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "95% CI Upper (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 23,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Mean Efficiency (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Sensitivity (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Specificity (%)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Processing Time (s)",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Efficiency Category",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  },
+  {
+   "column": "S3 Processing Time",
+   "generator": "numpy_legacy:uniform",
+   "seed": 42,
+   "n": 8,
+   "decoys": {
+    "seeds": 20,
+    "with_a_match": 0,
+    "best_net_bits": null
+   },
+   "status": "rejected",
+   "reason": "no match on this stream"
+  }
+ ],
+ "values_file": "unexplained.csv"
+}

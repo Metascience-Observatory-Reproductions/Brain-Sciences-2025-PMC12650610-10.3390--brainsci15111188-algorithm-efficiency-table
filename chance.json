@@ -1,0 +1,112 @@
+{
+ "method": "rngdetect.report.chance",
+ "n_sequences": 1306300000.0,
+ "cut_one_in": 10000,
+ "groups": [
+  {
+   "group": "sd_screen",
+   "tier": "detector",
+   "n": 9,
+   "note": "uniform(1.5, 2.8) draws 37-45; the screen matched rows 15-22 (draws 37-44), row 23 is the next draw of the same recipe",
+   "scored_on": "values",
+   "free_parameters": 2,
+   "tolerance": 0.0001137411446,
+   "evidence_bits": 84.03,
+   "cost_bits": 36.13,
+   "net_bits": 47.9,
+   "seed": "42"
+  },
+  {
+   "group": "sd_rows_3_14",
+   "tier": "extension",
+   "n": 12,
+   "note": "uniform(1.5, 2.8) draws 25-36, accepted by extend_search (affine, position 25)",
+   "free_parameters": 2,
+   "kind": "affine",
+   "evidence_bits": 121.02,
+   "cost_bits": 15.54,
+   "net_bits": 105.48
+  },
+  {
+   "group": "mean_efficiency",
+   "tier": "extension",
+   "n": 23,
+   "note": "uniform(87, 94) draws 0-22, accepted by extend_search (affine, position 0)",
+   "free_parameters": 2,
+   "kind": "affine",
+   "evidence_bits": 250.05,
+   "cost_bits": 15.54,
+   "net_bits": 234.51
+  },
+  {
+   "group": "sd_row_1",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "equal to uniform(1.5, 2.8) draw 23, but a single cell next to the near-miss in row 2; not tested on its own"
+  },
+  {
+   "group": "sd_row_2_near_miss",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "near-miss: printed 2.092809079, draw 24 gives 2.092890979; the printed CI fits the generated SD"
+  },
+  {
+   "group": "sample_size",
+   "tier": "not_counted",
+   "n": 23,
+   "note": "equal in 23 of 23 rows to randint(45, 100) continuing the stream after draw 45; integer draws are not in extend_search's menu, so untested"
+  },
+  {
+   "group": "ci_lower",
+   "tier": "derived",
+   "n": 9,
+   "note": "mean - 1.959964 * SD / sqrt(n)"
+  },
+  {
+   "group": "ci_lower_b",
+   "tier": "derived",
+   "n": 13,
+   "note": "mean - 1.959964 * SD / sqrt(n)"
+  },
+  {
+   "group": "ci_lower_near_miss",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "near-miss: printed 91.62543391, generated 91.62543991"
+  },
+  {
+   "group": "ci_upper",
+   "tier": "derived",
+   "n": 21,
+   "note": "mean + 1.959964 * SD / sqrt(n)"
+  },
+  {
+   "group": "ci_upper_b",
+   "tier": "derived",
+   "n": 1,
+   "note": "mean + 1.959964 * SD / sqrt(n)"
+  },
+  {
+   "group": "ci_upper_near_miss",
+   "tier": "not_counted",
+   "n": 1,
+   "note": "near-miss: printed 88.422895, generated 88.4228959 (one digit fewer)"
+  },
+  {
+   "group": "s3_all",
+   "tier": "not_counted",
+   "n": 32,
+   "note": "equal in 32 of 32 cells after np.random.seed(42) again (uniform(85,95), uniform(85,95), uniform(50,200)) averaged over groups of the 23 algorithms; the grouping is not published and was fitted to the S3 Mean Efficiency column"
+  }
+ ],
+ "independent_values": 44,
+ "free_parameters": 6,
+ "derived_values": 44,
+ "not_counted_values": 59,
+ "evidence_bits": 455.1,
+ "cost_bits": 67.21,
+ "excess_bits": 387.89,
+ "log10_chance": -107.65,
+ "chance": "less than 1 in a trillion",
+ "passes": true
+}

@@ -1,0 +1,14 @@
+group,tier,columns,rows,free_parameters,position,tolerance,extension_column,seed,selected_from,note
+sd_screen,detector,Standard Deviation,15-23,2,detector,,,42,,"uniform(1.5, 2.8) draws 37-45; the screen matched rows 15-22 (draws 37-44), row 23 is the next draw of the same recipe"
+sd_rows_3_14,extension,Standard Deviation,3-14,2,,,Standard Deviation rows 3-14,42,,"uniform(1.5, 2.8) draws 25-36, accepted by extend_search (affine, position 25)"
+mean_efficiency,extension,Mean Efficiency (%),,2,,,Mean Efficiency (%),42,,"uniform(87, 94) draws 0-22, accepted by extend_search (affine, position 0)"
+sd_row_1,not_counted,Standard Deviation,1-1,0,,,,42,,"equal to uniform(1.5, 2.8) draw 23, but a single cell next to the near-miss in row 2; not tested on its own"
+sd_row_2_near_miss,not_counted,Standard Deviation,2-2,0,,,,42,,"near-miss: printed 2.092809079, draw 24 gives 2.092890979; the printed CI fits the generated SD"
+sample_size,not_counted,Sample Size,,2,,,,42,,"equal in 23 of 23 rows to randint(45, 100) continuing the stream after draw 45; integer draws are not in extend_search's menu, so untested"
+ci_lower,derived,95% CI Lower (%),1-9,0,,,,42,,mean - 1.959964 * SD / sqrt(n)
+ci_lower_b,derived,95% CI Lower (%),11-23,0,,,,42,,mean - 1.959964 * SD / sqrt(n)
+ci_lower_near_miss,not_counted,95% CI Lower (%),10-10,0,,,,42,,"near-miss: printed 91.62543391, generated 91.62543991"
+ci_upper,derived,95% CI Upper (%),1-21,0,,,,42,,mean + 1.959964 * SD / sqrt(n)
+ci_upper_b,derived,95% CI Upper (%),23-23,0,,,,42,,mean + 1.959964 * SD / sqrt(n)
+ci_upper_near_miss,not_counted,95% CI Upper (%),22-22,0,,,,42,,"near-miss: printed 88.422895, generated 88.4228959 (one digit fewer)"
+s3_all,not_counted,S3 Mean Efficiency (%);S3 Sensitivity (%);S3 Specificity (%);S3 Processing Time (s),1-8,0,,,,42,,"equal in 32 of 32 cells after np.random.seed(42) again (uniform(85,95), uniform(85,95), uniform(50,200)) averaged over groups of the 23 algorithms; the grouping is not published and was fitted to the S3 Mean Efficiency column"
